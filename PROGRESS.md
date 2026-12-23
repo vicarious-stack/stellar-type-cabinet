@@ -15,3 +15,11 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** 17 archive entries matched their extracted files before the provenance update. The organizer's live detail, rules and resources pages confirmed the critical event facts. Git, gh, repository access and Node/npm passed the current probes.
 - **Next:** Complete Step 0 by validating a demonstrable edge for the existing typed-label diagnostic against Stellar Lab. Carry the rejected decision as historical evidence.
 - **Open items:** Data already marked as a gap remains recorded in the pack. Step 2.5 is optional for Full Orbit and omitted. Public actions remain gated.
+
+## 2026-12-23 · Step 0 comparison checkpoint
+
+- **Status:** PARTIAL, blocked at comparative admission. The original Type Cabinet scope is retained.
+- **Changed:** `docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md`, resource INDEX checksum, and this progress record.
+- **Verification:** Stellar SDK 17.4.0 round-tripped three distinct ledger keys for one label. The prepared fixture matched only the symbol. Public Testnet protocol 30 accepted the single three-key lookup and returned no entries for the fixture address. The live Lab form showed per-entry ScVal inputs and supports adding keys. No application build or test is available.
+- **Conflict recorded:** Dot's older private admission process and reports used a different kickoff. The live kit's decisive-win/no-clear-loss gate governs this resume. The prior adverse result and this probe do not release a brief.
+- **Next:** Resume Step 0 from the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md) once there is evidence for the actual diagnosis and the comparison. Architect work remains gated.
