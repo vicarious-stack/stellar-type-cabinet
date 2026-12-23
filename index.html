@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check how a workshop label is typed in Stellar contract storage.">
+  <title>Type Cabinet</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Type Cabinet</h1>
+      <p>Find which key type a workshop label uses in Stellar contract storage.</p>
+    </header>
+    <form id="lookup" novalidate>
+      <fieldset id="inputs">
+        <legend>Look up a label</legend>
+        <label for="source">Source</label>
+        <select id="source">
+          <option value="exercise">Library exercise</option>
+          <option value="testnet">Public Stellar Testnet</option>
+        </select>
+        <p id="source-note" class="note"></p>
+        <label for="label">Workshop label</label>
+        <input id="label" autocomplete="off" spellcheck="false" aria-describedby="label-help">
+        <p id="label-help" class="note">1–32 letters, digits or underscores. Case counts.</p>
+        <label for="contract">Contract ID</label>
+        <input id="contract" autocomplete="off" spellcheck="false">
+        <label for="durability">Storage durability</label>
+        <select id="durability">
+          <option value="persistent">Persistent</option>
+          <option value="temporary">Temporary</option>
+        </select>
+        <button type="submit">Look up label</button>
+      </fieldset>
+    </form>
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">Key matches</h2>
+      <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <table>
+        <thead><tr><th scope="col">Key type</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">String</th><td id="string">—</td></tr>
+          <tr><th scope="row">Symbol</th><td id="symbol">—</td></tr>
+          <tr><th scope="row">Bytes</th><td id="bytes">—</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <noscript><p>JavaScript is needed for the lookup.</p></noscript>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
