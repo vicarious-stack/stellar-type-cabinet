@@ -82,3 +82,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** Browser reached the official deployment guide. Active GitHub identity and private repository access were checked. No Testnet action ran at this checkpoint.
 - **Next:** Prepare and verify a constructor-seeded persistent `TideRoom` symbol entry and a script that runs the shipped typed-key lookup. The build system's gate concierge requires named approval before using the Testnet burner, claiming funds, or sending transactions.
 - **Open:** The proof needs a funded project-only Testnet account. Public visibility and DoraHacks filing are held by the owner.
+
+## 2026-12-23 · Step 3 project burner verified
+
+- **Completed:** Created the consented project-only Testnet burner with Stellar CLI 30.0.1 in the OS credential store.
+- **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
+- **Verified:** Stellar CLI read the public account address `GCP7AMVQMRJFK52P7M4U2U42NPS6NCLYAY4FZHTQKICJS6GZ3HWCIFPF` from the named identity.
+- **Next:** Claim official Friendbot Testnet XLM and verify the funding receipt.
