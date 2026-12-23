@@ -12,7 +12,7 @@ Ready to paste. The entrant signs in, checks the team fields and presses Submit;
 | Transaction hash | 0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d |
 | Stack | Stellar JavaScript SDK 17.4.0, strict TypeScript, Vite, Soroban SDK 30.0.0 |
 | License | MIT |
-| Demo video | None (optional under the event rules) |
+| Demo video | [Captioned demo video](https://github.com/vicarious-stack/stellar-type-cabinet/releases/tag/demo-walkthrough) |
 | Team | Fill from the entrant's profile |
 
 ## Description (paste below)

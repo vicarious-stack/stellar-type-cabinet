@@ -26,6 +26,8 @@ npm run dev
 
 ## Demo
 
+[Watch the demo video](https://github.com/vicarious-stack/stellar-type-cabinet/releases/tag/demo-walkthrough) (2:00, captioned MP4).
+
 1. Select **Look up label**. The offline library exercise shows one symbol match and no string or bytes match.
 2. Choose **Public Stellar Testnet**, enter contract `CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA` and label `TideRoom`, keep **Persistent**, and look up again. This reads this project's own contract and finds only the symbol.
 3. The Testnet source pre-fills `ResList`, a publicly observable third-party contract, as a second live example. This project does not control it, so its state can change or expire.
