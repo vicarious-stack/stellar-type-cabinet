@@ -52,3 +52,7 @@ The **idea-stage working-product comparison ties on the demonstrated lookup**. B
 The demonstrated advantage closes the prior concept comparison for the scoped diagnostic. Selected one [brief](../idea-forge/2026-12-23-type-cabinet-brief.md). The public contract belongs to a third party and is used as read-only reference material. No Testnet state changed. The event deadline allows a small private implementation of this bounded workflow.
 
 **Next:** Step 1 architect intake from the selected brief. Obtain and review the design and executable plan before implementation. [Stellar Lab](https://lab.stellar.org/endpoints/rpc/get-ledger-entries) · [Stellar RPC](https://developers.stellar.org/docs/data/apis/rpc/api-reference/methods/getLedgerEntries)
+
+## 2026-12-23 · Type Cabinet architecture
+
+The owner started Step 1 and delegated design choices. The spec preserves one label, three exact typed-key checks and the original kiosk example. The explicit source selector separates the offline fixture and read-only Testnet. The third-party reference is attributed, with release evidence left pending. Node 24.19.0, package pins and installed Chrome are available. The public RPC accepted browser CORS from loopback and returned a successful explicit empty result for a missing key. The plan covers the installed SDK's omitted-entries representation as well.
