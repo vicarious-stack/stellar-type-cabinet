@@ -54,3 +54,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** index.html, src/style.css, src/main.ts.
 - **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was built in.
 - **Next:** Run the clean production browser gate and the separate live Testnet reference check under task cabinet:3.
+
+## 2026-12-23 · Task cabinet:3 complete
+
+- **Changed:** scripts/check-browser.mjs.
+- **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was PASS Browser Type Cabinet keyboard and lookup states. Live browser verification: Public Testnet, ledger 6402290. One exact key matched. Live reference rows: No match, Found, No match
+- **Next:** Write the R1 README with event run instructions under task cabinet:4.
