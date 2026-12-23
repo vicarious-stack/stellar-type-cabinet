@@ -42,3 +42,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the four-task plan and manifest, offline and Testnet proof requirements, stack tollgate, private submission draft and runsheet.
 - **Verified:** independent spec review approved. Independent plan findings were corrected for dependency signatures, README ordering, precise Stellar SDK types, optional empty entries and timeout behavior. Reran the corrected plan snippets in a scratch directory with the pinned dependencies. Type-check and all six tests passed. Validated the exact plan projection, four-task dependency graph and required signatures. None of these private tasks requires signing, deployment or funds.
 - **Next:** Dispatch `cabinet:1` from the canonical plan, then independently verify and push each task before its dependent task starts.
+
+## 2026-12-23 · Task cabinet:1 complete
+
+- **Changed:** package.json, package-lock.json, tsconfig.json, .gitignore, src/lookup.ts, tests/lookup.test.ts.
+- **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was # pass 6.
+- **Next:** Build and verify the operator panel under task cabinet:2.
