@@ -11,7 +11,7 @@
     "test:browser": "node scripts/check-browser.mjs",
     "check": "tsc --noEmit && npm test",
     "build": "tsc --noEmit && vite build",
-    "verify:testnet": "node scripts/verify-testnet-proof.mjs"
+    "verify:testnet": "node --experimental-strip-types scripts/verify-testnet-proof.mjs"
   },
   "dependencies": {
     "@stellar/stellar-sdk": "17.4.0"

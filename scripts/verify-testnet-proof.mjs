@@ -1,5 +1,5 @@
 // Re-verify the project-owned Testnet fixture from public data. Read-only, no wallet.
-// Usage: node scripts/verify-testnet-proof.mjs [contract txHash sourceAccount wasmSha256]
+// Usage: npm run verify:testnet --  [contract txHash sourceAccount wasmSha256]
 // With no arguments it checks the values recorded in docs/gates/testnet-proof.json.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
