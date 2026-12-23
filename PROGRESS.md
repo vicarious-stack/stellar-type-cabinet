@@ -60,3 +60,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** scripts/check-browser.mjs.
 - **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was PASS Browser Type Cabinet keyboard and lookup states. Live browser verification: Public Testnet, ledger 6402290. One exact key matched. Live reference rows: No match, Found, No match
 - **Next:** Write the R1 README with event run instructions under task cabinet:4.
+
+## 2026-12-23 · Task cabinet:4 complete
+
+- **Changed:** README.md.
+- **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was PASS.
+- **Next:** Record the private build closeout and verify the remote main ref.
