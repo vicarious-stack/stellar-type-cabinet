@@ -55,4 +55,4 @@ Install with `npm ci`, then start the demo with `npm run dev`. No environment va
 
 ## License
 
-Private working repository. A public license is pending the release decision.
+Source licensing remains undecided.

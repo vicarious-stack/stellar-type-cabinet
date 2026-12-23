@@ -1,4 +1,4 @@
-# Type Cabinet — private Full Orbit draft
+# Type Cabinet — Full Orbit draft
 
 | Field | Draft value |
 | --- | --- |
@@ -11,7 +11,7 @@
 | Run instructions | Install with `npm ci`, start with `npm run dev`, open http://127.0.0.1:5173 and select **Look up label**. No environment variables are required. |
 | Demo video | The official event allows entries without a video. |
 
-TBD-post-build: public repository URL
+Public source repository [Type Cabinet](https://github.com/vicarious-stack/stellar-type-cabinet).
 
 ### Project-owned Stellar Testnet evidence
 
@@ -28,4 +28,4 @@ Run from the repository root using Node 24 after `npm ci`. The command reads pub
 node scripts/verify-testnet-proof.mjs CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA 0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d GCP7AMVQMRJFK52P7M4U2U42NPS6NCLYAY4FZHTQKICJS6GZ3HWCIFPF 0d98f3c28245d8e8bbb8dffcdad655011ae879cb3dcaa2bad173be3a1171c625
 ```
 
-Filing is held by the owner. A public repository URL and license are pending the release decision. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
+The final Submit action is held by the owner. Source licensing remains undecided. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
