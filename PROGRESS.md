@@ -29,3 +29,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the comparison record and selected `docs/idea-forge/2026-12-23-type-cabinet-brief.md`.
 - **Verified:** the one-label SDK probe and three-key Stellar Lab browser lookup identified the same live Testnet symbol entry. No application build, deployment or contest submission is claimed.
 - **Next:** Step 1 architect intake from the selected brief, then design and plan verification before implementation.
+
+## 2026-12-23 · Step 1 delegated design
+
+- **Changed:** `docs/superpowers/specs/2026-12-23-type-cabinet-design.md` and this progress record. The owner authorized Step 1 in this session and delegated the design choices.
+- **Decision:** one exact three-key lookup, with a deterministic library exercise and a separate attributed public Testnet reference.
+- **Verified:** matched the design against the accepted brief, the real positive comparison, and the read-only private scope.
+- **Next:** independent spec review, then a reviewed executable plan and validated manifest before product implementation.
