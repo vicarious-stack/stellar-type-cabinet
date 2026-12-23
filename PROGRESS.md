@@ -117,3 +117,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** [Contract](https://lab.stellar.org/r/testnet/contract/CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA) and [creation transaction](https://stellar.expert/explorer/testnet/tx/0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d) at ledger 6402497. RPC verified the signer, returned contract address and the deployed Wasm digest. The shipped lookup tested all three exact keys at ledger 6402501 and found only the persistent symbol with value `1`.
 - **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `docs/superpowers/manifest.json`, `PROGRESS.md`, `docs/gates/testnet-proof.json`, `README.md`.
 - **Next:** Step 3 proof and the private draft are complete. The owner holds the visibility change and organizer filing.
+
+## 2026-12-23 · Step 3 private draft replay checked
+
+- **Completed:** Added a read-only replay command to the submission draft and verified it against Testnet RPC and the committed proof archive.
+- **Files:** `docs/gates/submission-draft.md`, `PROGRESS.md`.
+- **Verified:** The command recovered the same successful transaction and reconfirmed the symbol-only result using the shipped lookup.
+- **Next:** The proof is complete. Public repository visibility and organizer filing remain on hold at the owner's direction.
