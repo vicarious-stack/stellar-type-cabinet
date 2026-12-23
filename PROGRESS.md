@@ -2,7 +2,7 @@
 
 ## 2026-12-23 · Repository audit
 
-- **Completed:** Phase 2 audit. Verified the canonical tree, history, remote heads, tags, open PRs and issues, and baseline build and test availability. See [AUDIT.md](AUDIT.md) and the original [STOP-REPORT.md](STOP-REPORT.md).
+- **Completed:** Phase 2 audit. Verified the canonical tree, history, remote heads, tags, open PRs and issues, and baseline build and test availability. See [AUDIT.md](docs/history/2026-12-23-AUDIT.md) and the original [STOP-REPORT.md](docs/history/2026-12-22-STOP-REPORT.md).
 - **Files:** `AUDIT.md`, `PROGRESS.md`.
 - **Product verification:** No build or test target at the audited HEAD. Both npm probes reached the missing `package.json` and returned `ENOENT`.
 - **Next:** Restore the verified event pack and tollgate. Then recover Dot’s Step 0 evidence or complete the current comparative gate for the same Type Cabinet concept.
@@ -144,3 +144,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** The live Full Orbit page requires a repository link, accepts Testnet proof and lists the demo video as optional. Its header showed **Log in** in the available browser. The live entrant form remains unfilled.
 - **Files:** `docs/gates/submission-draft.md`, `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
 - **Next:** The owner signs in to the intended DoraHacks profile. Re-check the profile identity, open the event's entry form, fill the draft fields and stop before Submit.
+
+## 2026-12-23 · Final polish for submission
+
+- **Changed:** MIT license; README and submission draft rewritten for the current state; earlier stop report and audit moved to `docs/history/` with a historical notice; `npm run verify:testnet` added, with a Horizon fallback for transactions that public RPC has pruned; Vite 7.3.8 and an axios 1.23.0 override; fixture storage lifetime extended on Testnet.
+- **Verified:** clean `npm ci`, TypeScript, six tests, production build, Chromium check (offline and one live read), dev server start, the Rust fixture test, the proof command on both the RPC and Horizon paths, and `npm audit` with no findings.
+- **Open:** DoraHacks sign-in, form and Submit stay with the owner.

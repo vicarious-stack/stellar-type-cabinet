@@ -1,3 +1,5 @@
+> **Historical record. It does not describe the current repository.** It reports an earlier attempt that stopped at idea selection. The app was built and verified on 2026-12-23, after this report. For the current state see the [README](../../README.md).
+
 # P02 Type Cabinet stop report
 
 **Status: FAILED.** The build stopped at idea selection, before architecture or implementation. After two corrective rounds, the kit's required comparison did not identify a proposal with a documented win and no clear loss, or a demonstrated tie across the judging criteria.

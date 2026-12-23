@@ -12,3 +12,13 @@ Updated 2026-12-23 UTC. Closing pass. GitHub reports `vicarious-stack` as the ac
 | 7. Submit the entry | Closing · C while owner holds filing | After separate release and identity verification, the owner controls the final Submit action and confirmation. | Finalizes an organizer-facing entry. | Held by owner. |
 
 Proposed order is 1 → 2 → 3. The proof uses synthetic app data. Step 2.5 remains optional under the event rules. The repository is publicly readable. The owner holds the final Submit action. [Full Orbit requirements](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
+
+## 2026-12-23 final polish
+
+Authorized by the owner for this pass: a project Testnet burner, an MIT license and publication.
+
+| Gate | Outcome |
+| --- | --- |
+| Second Testnet burner for storage maintenance | Done. Alias `full-orbit-type-cabinet-ttl` in the OS credential store, public address `GCDSGNISDK5CSTINAHGX5H6SK35TJYTK7MUR4KWXOLS3ZAKXR2JU6KUF`, funded by Friendbot transaction `0a4ab88cb6292ba42c82846e6a2c693bf531476234ef593ea06d386ce7d74469`. The first burner was left untouched. |
+| Extend the fixture's storage lifetime | Done. Instance, persistent entry and Wasm code were due to expire around 2026-12-30, shortly after the deadline. Extended to about ledger 9,513,500; hashes are in [testnet-proof.json](testnet-proof.json). |
+| Source license | Done. MIT. |

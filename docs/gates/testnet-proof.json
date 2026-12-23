@@ -53,5 +53,21 @@
     "extXdr": "AAAAAA=="
   },
   "wasmUploadTransaction": "05561b3800e60074f6db8154faa98ea6f327df1748c16ca2a8b66b47525f4251",
-  "fixtureSourceCommit": "a713b541b3bf913cbdaf3eb320da7b675f7abe90"
+  "fixtureSourceCommit": "a713b541b3bf913cbdaf3eb320da7b675f7abe90",
+  "ttlExtensions": {
+    "signer": "GCDSGNISDK5CSTINAHGX5H6SK35TJYTK7MUR4KWXOLS3ZAKXR2JU6KUF",
+    "note": "Recorded after the lookup above, whose liveUntilLedgerSeq predates these extensions.",
+    "instance": {
+      "transactionHash": "d4630aae27d7ecf430814698187ee47d8d9cebbd54618acf2cb61b105c1e6f97",
+      "liveUntilLedgerSeq": 9513527
+    },
+    "tideRoomSymbol": {
+      "transactionHash": "b68ab8fa62c7e71653e6c61b3a9ac1bfbacfaef663e6b398b02d665e66bf52b1",
+      "liveUntilLedgerSeq": 9513529
+    },
+    "wasmCode": {
+      "transactionHash": "b7a0c274994cf4923eb61d2e8230981cb78b36ea47760cfabfab1bc428c49f9a",
+      "liveUntilLedgerSeq": 9513531
+    }
+  }
 }
