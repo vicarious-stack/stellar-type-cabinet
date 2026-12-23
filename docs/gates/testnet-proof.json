@@ -1,0 +1,57 @@
+{
+  "network": "Stellar Testnet",
+  "contract": "CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA",
+  "sourceAccount": "GCP7AMVQMRJFK52P7M4U2U42NPS6NCLYAY4FZHTQKICJS6GZ3HWCIFPF",
+  "transactionHash": "0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d",
+  "transactionLedger": 6402497,
+  "closedAt": "2026-12-23T14:29:03Z",
+  "status": "SUCCESS",
+  "envelopeXdr": "AAAAAgAAAACf8DKwZFJVd0/7OU1Tmmvl5ol4BjhcnnBSBJl42dnsJAAAy5AAYbFiAAAAAgAAAAAAAAAAAAAAAQAAAAAAAAAYAAAAAQAAAAAAAAAAAAAAAJ/wMrBkUlV3T/s5TVOaa+XmiXgGOFyecFIEmXjZ2ewkDZjzwoJF2Oi7uN/82tZVARroecs9yqK60XO+OhFxxiUAAAAADZjzwoJF2Oi7uN/82tZVARroecs9yqK60XO+OhFxxiUAAAABAAAAAAAAAAIAAAAAAAAAAAAAAACf8DKwZFJVd0/7OU1Tmmvl5ol4BjhcnnBSBJl42dnsJA2Y88KCRdjou7jf/NrWVQEa6HnLPcqiutFzvjoRccYlAAAAAA2Y88KCRdjou7jf/NrWVQEa6HnLPcqiutFzvjoRccYlAAAAAAAAAAAAAAABAAAAAAAAAAEAAAAHDZjzwoJF2Oi7uN/82tZVARroecs9yqK60XO+OhFxxiUAAAACAAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAAA8AAAAIVGlkZVJvb20AAAABAAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAABQAAAABAAiBPQAAAAAAAAC4AAAAAAAAyywAAAAB2dnsJAAAAEDLZsmK1A2Xy7vVUcFaW1gE0kKhTCB2fvqO4HXzWKNs00d2PcUwmcE0aybyI3+vsLy++Vd845uiN11Kw0u3CKYL",
+  "resultXdr": "AAAAAAAAovgAAAAAAAAAAQAAAAAAAAAYAAAAAIRub0pQNPzcDJrxayyZC7ynv7QKpxoYSkwXq/fzdkAMAAAAAA==",
+  "wasmSha256": "0d98f3c28245d8e8bbb8dffcdad655011ae879cb3dcaa2bad173be3a1171c625",
+  "query": {
+    "label": "TideRoom",
+    "contract": "CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA",
+    "durability": "persistent"
+  },
+  "keys": [
+    {
+      "type": "string",
+      "xdr": "AAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAAA4AAAAIVGlkZVJvb20AAAAB"
+    },
+    {
+      "type": "symbol",
+      "xdr": "AAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAAA8AAAAIVGlkZVJvb20AAAAB"
+    },
+    {
+      "type": "bytes",
+      "xdr": "AAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAAA0AAAAIVGlkZVJvb20AAAAB"
+    }
+  ],
+  "lookup": {
+    "rows": [
+      {
+        "type": "string",
+        "present": false
+      },
+      {
+        "type": "symbol",
+        "present": true
+      },
+      {
+        "type": "bytes",
+        "present": false
+      }
+    ],
+    "ledger": 6402501
+  },
+  "entry": {
+    "key": "AAAABgAAAAFw4n7aJO5bGHEhrz4/jNiDc/k+U5ic+/BgI5FMkniPzAAAAA8AAAAIVGlkZVJvb20AAAAB",
+    "xdr": "AAAABgAAAAAAAAABcOJ+2iTuWxhxIa8+P4zYg3P5PlOYnPvwYCORTJJ4j8wAAAAPAAAACFRpZGVSb29tAAAAAQAAAAMAAAAB",
+    "lastModifiedLedgerSeq": 6402497,
+    "liveUntilLedgerSeq": 6523456,
+    "extXdr": "AAAAAA=="
+  },
+  "wasmUploadTransaction": "05561b3800e60074f6db8154faa98ea6f327df1748c16ca2a8b66b47525f4251",
+  "fixtureSourceCommit": "a713b541b3bf913cbdaf3eb320da7b675f7abe90"
+}

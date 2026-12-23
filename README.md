@@ -7,6 +7,8 @@ See which Soroban key type a workshop label uses, with one read-only lookup.
 
 Open the local page and select **Look up label**. The synthetic TideRoom exercise shows one symbol match, with no string or bytes match. For a separate live reference, choose **Public Stellar Testnet** and rerun the lookup with the prefilled third-party ResList example. Its ledger state can change.
 
+The project-owned Testnet exercise uses persistent `TideRoom` in the [Type Cabinet proof contract](https://lab.stellar.org/r/testnet/contract/CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA). Select **Public Stellar Testnet**, enter that contract and label, and choose **Look up label**. The verified result was string absent, symbol present and bytes absent at ledger 6402501. [Proof and replay details](docs/gates/submission-draft.md)
+
 ## What it does
 
 A replacement library kiosk can miss a workshop if it uses a different storage key type. Type Cabinet encodes the same visible label as a string, a symbol and bytes, then checks all three at a chosen storage durability. It reports each match, including when several keys exist. Service or validation failures have their own status.

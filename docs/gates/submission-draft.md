@@ -13,8 +13,11 @@
 
 TBD-post-build: public repository URL
 
-TBD-post-build: project-owned Stellar Testnet contract and deployment receipt
+### Project-owned Stellar Testnet evidence
 
-The project will verify its own fixture with the same three-key lookup. The expected persistent `TideRoom` result is string absent, symbol present and bytes absent. The proof will include the contract ID, deployment transaction, ledger and stored fixture value.
+- Contract [`CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA`](https://lab.stellar.org/r/testnet/contract/CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA).
+- Successful creation [`0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d`](https://stellar.expert/explorer/testnet/tx/0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d) at ledger 6402497.
+- The project burner signed the creation transaction. RPC confirmed the contract's Wasm matched the reviewed build.
+- The shipped lookup checked persistent `TideRoom` at ledger 6402501 and returned string absent, symbol present and bytes absent. The symbol entry held `1` as a Stellar `u32`. The [verification record](testnet-proof.json) retains the receipt and exact ledger keys.
 
-Filing remains contingent on permission, public licensing, and project-specific Stellar evidence. The third-party ResList lookup demonstrates interoperability. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
+Filing is held by the owner. A public repository URL and license are pending the release decision. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
