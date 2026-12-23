@@ -66,3 +66,11 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** README.md.
 - **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was PASS.
 - **Next:** Record the private build closeout and verify the remote main ref.
+
+## 2026-12-23 · Step 2 complete for the private build
+
+- **Completed:** all four declared tasks. The original kiosk diagnostic runs locally with a synthetic TideRoom exercise and a separate, explicitly selected read-only Testnet source.
+- **Verified independently:** clean npm installation, strict TypeScript, six tests, Vite production build, the R1 README gate, and Chromium at 390 px. The browser exercise verified keyboard focus and activation, the status region, the three result rows, invalid input, zero matches, source reset, and a simulated RPC failure. Screen-reader speech was outside this run.
+- **Live reference:** Chromium ran one read with three exact keys on public Testnet. Ledger 6402290 returned only the symbol match for the third-party ResList reference.
+- **Run locally:** `npm ci`, then `npm run dev`. Select **Look up label** in the default Library exercise.
+- **Next:** the requested private build is complete. Contest publication and submission remain separate from this milestone.

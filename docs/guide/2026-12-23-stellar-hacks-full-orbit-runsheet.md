@@ -56,3 +56,7 @@ The demonstrated advantage closes the prior concept comparison for the scoped di
 ## 2026-12-23 · Type Cabinet architecture
 
 The owner started Step 1 and delegated design choices. The spec preserves one label, three exact typed-key checks and the original kiosk example. The explicit source selector separates the offline fixture and read-only Testnet. The third-party reference is attributed, with release evidence left pending. Node 24.19.0, package pins and installed Chrome are available. The public RPC accepted browser CORS from loopback and returned a successful explicit empty result for a missing key. The plan covers the installed SDK's omitted-entries representation as well.
+
+## 2026-12-23 · Private build green
+
+Step 1 and all four Step 2 tasks are complete. The original kiosk workflow runs in the production browser bundle. The synthetic fixture and a separate public reference lookup returned the expected String, Symbol and Bytes result rows. Tests, build, browser and documentation gates were rerun by the orchestrator. The launch path and live receipt are in [PROGRESS.md](../../PROGRESS.md).
