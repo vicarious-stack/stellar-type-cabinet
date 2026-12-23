@@ -20,6 +20,18 @@ Public source repository [Type Cabinet](https://github.com/vicarious-stack/stell
 - The project burner signed the creation transaction. RPC confirmed the contract's Wasm matched the reviewed build.
 - The shipped lookup checked persistent `TideRoom` at ledger 6402501 and returned string absent, symbol present and bytes absent. The symbol entry held `1` as a Stellar `u32`. The [verification record](testnet-proof.json) retains the receipt and exact ledger keys.
 
+### DoraHacks description
+
+A replacement library kiosk can miss a workshop when it looks up the right label with the wrong Soroban storage type. Type Cabinet checks the same label as a string, a symbol and bytes in one read-only request and reports each exact match. Select the offline exercise to try it without network access.
+
+For the project-owned Testnet fixture, the `TideRoom` lookup found a persistent symbol and no string or bytes entry. The public repository includes the fixture, test suite and instructions to repeat the lookup.
+
+- [Public source and run instructions](https://github.com/vicarious-stack/stellar-type-cabinet)
+- [Stellar Testnet contract](https://lab.stellar.org/r/testnet/contract/CBYOE7W2ETXFWGDREGXT4P4M3CBXH6J6KOMJZ67QMARZCTESPCH4ZLUA)
+- [Verified Testnet transaction](https://stellar.expert/explorer/testnet/tx/0dddf4ddef49cdc82a128d0820660381de0747c05e265f91029eaa7c114f993d)
+
+Use the verified public repository URL for the required source link. The event lists a demo video as optional. Entrant and team fields depend on the authorized profile. [Full Orbit requirements](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail), [DoraHacks Build documentation](https://hellodorahacks.github.io/dorahacks-wiki/features/build/)
+
 ### Replay the Testnet check
 
 Run from the repository root using Node 24 after `npm ci`. The command reads public data through Stellar RPC and needs no wallet. Testnet resets and RPC history retention can limit later replay. The recorded proof remains in this repository. [Stellar RPC retention](https://developers.stellar.org/docs/data/apis/rpc/api-reference/methods/getTransaction)
