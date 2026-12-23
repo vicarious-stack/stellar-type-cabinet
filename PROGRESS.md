@@ -23,3 +23,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verification:** Stellar SDK 17.4.0 round-tripped three distinct ledger keys for one label. The prepared fixture matched only the symbol. Public Testnet protocol 30 accepted the single three-key lookup and returned no entries for the fixture address. The live Lab form showed per-entry ScVal inputs and supports adding keys. No application build or test is available.
 - **Conflict recorded:** Dot's older private admission process and reports used a different kickoff. The live kit's decisive-win/no-clear-loss gate governs this resume. The prior adverse result and this probe do not release a brief.
 - **Next:** Resume Step 0 from the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md) once there is evidence for the actual diagnosis and the comparison. Architect work remains gated.
+
+## 2026-12-23 · Step 0 complete
+
+- **Changed:** the comparison record and selected `docs/idea-forge/2026-12-23-type-cabinet-brief.md`.
+- **Verified:** the one-label SDK probe and three-key Stellar Lab browser lookup identified the same live Testnet symbol entry. No application build, deployment or contest submission is claimed.
+- **Next:** Step 1 architect intake from the selected brief, then design and plan verification before implementation.
