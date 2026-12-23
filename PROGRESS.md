@@ -48,3 +48,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** package.json, package-lock.json, tsconfig.json, .gitignore, src/lookup.ts, tests/lookup.test.ts.
 - **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was # pass 6.
 - **Next:** Build and verify the operator panel under task cabinet:2.
+
+## 2026-12-23 · Task cabinet:2 complete
+
+- **Changed:** index.html, src/style.css, src/main.ts.
+- **Verified:** Orchestrator checked exact scope and independently reran the planned gate. Result was built in.
+- **Next:** Run the clean production browser gate and the separate live Testnet reference check under task cabinet:3.
