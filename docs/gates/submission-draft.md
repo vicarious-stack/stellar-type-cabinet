@@ -13,6 +13,8 @@
 
 TBD-post-build: public repository URL
 
-TBD-post-build: authorized, independently verifiable project-owned Stellar reference
+TBD-post-build: project-owned Stellar Testnet contract and deployment receipt
+
+The project will verify its own fixture with the same three-key lookup. The expected persistent `TideRoom` result is string absent, symbol present and bytes absent. The proof will include the contract ID, deployment transaction, ledger and stored fixture value.
 
 Filing remains contingent on permission, public licensing, and project-specific Stellar evidence. The third-party ResList lookup demonstrates interoperability. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)

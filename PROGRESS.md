@@ -74,3 +74,11 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Live reference:** Chromium ran one read with three exact keys on public Testnet. Ledger 6402290 returned only the symbol match for the third-party ResList reference.
 - **Run locally:** `npm ci`, then `npm run dev`. Select **Look up label** in the default Library exercise.
 - **Next:** the requested private build is complete. Contest publication and submission remain separate from this milestone.
+
+## 2026-12-23 · Step 3 closing ledger pushed
+
+- **Completed:** Planned project-owned Stellar Testnet proof and updated the private submission draft with exact evidence fields.
+- **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `PROGRESS.md`.
+- **Verified:** Browser reached the official deployment guide. Active GitHub identity and private repository access were checked. No Testnet action ran at this checkpoint.
+- **Next:** Prepare and verify a constructor-seeded persistent `TideRoom` symbol entry and a script that runs the shipped typed-key lookup. The build system's gate concierge requires named approval before using the Testnet burner, claiming funds, or sending transactions.
+- **Open:** The proof needs a funded project-only Testnet account. Public visibility and DoraHacks filing are held by the owner.
